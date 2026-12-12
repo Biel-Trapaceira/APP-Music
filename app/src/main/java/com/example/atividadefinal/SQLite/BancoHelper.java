@@ -1,4 +1,4 @@
-package com.example.atividadefinal;
+package com.example.atividadefinal.SQLite;
 
 import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;

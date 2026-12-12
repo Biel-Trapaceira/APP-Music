@@ -12,6 +12,9 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.example.atividadefinal.Adapter.MusicaAdapter;
+import com.example.atividadefinal.SQLite.MusicaDAO;
+
 import java.util.ArrayList;
 import java.util.List;
 

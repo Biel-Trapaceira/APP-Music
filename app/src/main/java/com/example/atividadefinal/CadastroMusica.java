@@ -8,6 +8,9 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import com.example.atividadefinal.DadosValidos.ValidacaoException;
+import com.example.atividadefinal.DadosValidos.Validador;
+import com.example.atividadefinal.SQLite.MusicaDAO;
 import com.google.android.material.appbar.MaterialToolbar;
 
 public class CadastroMusica extends AppCompatActivity {

@@ -1,10 +1,12 @@
-package com.example.atividadefinal;
+package com.example.atividadefinal.SQLite;
 
 import android.content.ContentValues;
 import android.content.Context;
 import android.database.Cursor;
 import android.database.SQLException;
 import android.database.sqlite.SQLiteDatabase;
+
+import com.example.atividadefinal.Musica;
 
 import java.util.ArrayList;
 import java.util.List;

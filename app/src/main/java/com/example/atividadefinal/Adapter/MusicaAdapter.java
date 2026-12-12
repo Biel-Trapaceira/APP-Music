@@ -1,4 +1,4 @@
-package com.example.atividadefinal;
+package com.example.atividadefinal.Adapter;
 
 import android.view.LayoutInflater;
 import android.view.View;
@@ -8,6 +8,9 @@ import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
+
+import com.example.atividadefinal.Musica;
+import com.example.atividadefinal.R;
 
 import java.util.List;
 
