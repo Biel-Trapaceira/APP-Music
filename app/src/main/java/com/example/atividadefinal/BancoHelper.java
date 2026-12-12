@@ -19,12 +19,12 @@ public class BancoHelper extends SQLiteOpenHelper {
     }
     @Override
     public void onCreate(SQLiteDatabase db) {
-        db.execSQL("CREATE TABLE "+ TABELA + " ("
-            + COL_ID + "INTEGER PRIMARY KEY AUTOINCREMENT, "
-            + COL_TITULO + "TEXT NOT NULL, "
-            + COL_ARTISTA + "TEXT NOT NULL, "
-            + COL_ALBUM + "TEXT, "
-            + COL_ANO + "INTEGER)");
+        db.execSQL("CREATE TABLE " + TABELA + " ("
+                + COL_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, "
+                + COL_TITULO + " TEXT NOT NULL, "
+                + COL_ARTISTA + " TEXT NOT NULL, "
+                + COL_ALBUM + " TEXT, "
+                + COL_ANO + " INTEGER)");
     }
     @Override
     public void onUpgrade(SQLiteDatabase db, int versaoAntiga, int versaoNova) {

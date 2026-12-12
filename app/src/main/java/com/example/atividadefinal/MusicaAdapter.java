@@ -3,6 +3,7 @@ package com.example.atividadefinal;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageButton;
 import android.widget.TextView;
 
 import androidx.annotation.NonNull;
@@ -11,10 +12,18 @@ import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
 
 public class MusicaAdapter extends RecyclerView.Adapter<MusicaAdapter.ViewH> {
-    private final List<Musica> musicas;     // essa mesma lista vai estar na Activity
 
-    public MusicaAdapter(List<Musica> musicas) {
+    public interface Listener {
+        void onEditar(Musica musica);
+        void onExcluir(Musica musica);
+    }
+
+    private final List<Musica> musicas;
+    private final Listener listener;
+
+    public MusicaAdapter(List<Musica> musicas, Listener listener) {
         this.musicas = musicas;
+        this.listener = listener;
     }
 
     @NonNull
@@ -33,19 +42,37 @@ public class MusicaAdapter extends RecyclerView.Adapter<MusicaAdapter.ViewH> {
         String album = (m.getAlbum() == null || m.getAlbum().isEmpty())
                 ? "Sem álbum" : m.getAlbum();
         h.txtDetalhes.setText(album + " • " + m.getAno());
+
+        h.itemView.setOnClickListener(v -> {
+            int pos = h.getAdapterPosition();
+            if (pos != RecyclerView.NO_POSITION) {
+                listener.onEditar(musicas.get(pos));
+            }
+        });
+
+        h.btnExcluir.setOnClickListener(v -> {
+            int pos = h.getAdapterPosition();
+            if (pos != RecyclerView.NO_POSITION) {
+                listener.onExcluir(musicas.get(pos));
+            }
+        });
     }
 
     @Override
     public int getItemCount() {
         return musicas.size();
     }
+
     static class ViewH extends RecyclerView.ViewHolder {
         TextView txtTitulo, txtArtista, txtDetalhes;
+        ImageButton btnExcluir;
+
         ViewH(@NonNull View itemView) {
             super(itemView);
             txtTitulo = itemView.findViewById(R.id.txtTitulo);
             txtArtista = itemView.findViewById(R.id.txtArtista);
             txtDetalhes = itemView.findViewById(R.id.txtDetalhes);
+            btnExcluir = itemView.findViewById(R.id.btnExcluir);
         }
     }
 }

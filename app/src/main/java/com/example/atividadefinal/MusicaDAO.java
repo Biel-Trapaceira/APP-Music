@@ -55,4 +55,36 @@ public class MusicaDAO {
         }
         return lista;
     }
+    public void atualizar(Musica musica) {
+        SQLiteDatabase db = helper.getWritableDatabase();
+        try {
+            ContentValues valores = new ContentValues();
+            valores.put(BancoHelper.COL_TITULO, musica.getTitulo());
+            valores.put(BancoHelper.COL_ARTISTA, musica.getArtista());
+            valores.put(BancoHelper.COL_ALBUM, musica.getAlbum());
+            valores.put(BancoHelper.COL_ANO, musica.getAno());
+
+            int linhas = db.update(BancoHelper.TABELA, valores,
+                    BancoHelper.COL_ID + " = ?",
+                    new String[]{String.valueOf(musica.getId())});
+            if (linhas == 0) {
+                throw new SQLException("Registro não encontrado");
+            }
+        } finally {
+            db.close();
+        }
+    }
+    public void excluir(int id) {
+        SQLiteDatabase db = helper.getWritableDatabase();
+        try {
+            int linhas = db.delete(BancoHelper.TABELA,
+                    BancoHelper.COL_ID + " = ?",
+                    new String[]{String.valueOf(id)});
+            if (linhas == 0) {
+                throw new SQLException("Registro não encontrado");
+            }
+        } finally {
+            db.close();
+        }
+    }
 }

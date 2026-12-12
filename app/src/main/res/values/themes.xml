@@ -1,9 +1,29 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.AtividadeFinal" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Base.Theme.AtividadeFinal" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/spotify_green</item>
+        <item name="colorOnPrimary">@color/spotify_bg</item>
+        <item name="colorSecondary">@color/spotify_green</item>
+        <item name="colorSurface">@color/spotify_bg</item>
+        <item name="colorOnSurface">@color/spotify_white</item>
+        <item name="colorOnSurfaceVariant">@color/spotify_gray</item>
+        <item name="colorOutline">#727272</item>
+        <item name="android:colorBackground">@color/spotify_bg</item>
+        <item name="android:statusBarColor">@color/spotify_bg</item>
+        <item name="android:navigationBarColor">@color/spotify_bg</item>
+        <item name="android:textColorPrimary">@color/spotify_white</item>
+        <item name="android:textColorSecondary">@color/spotify_gray</item>
     </style>
 
     <style name="Theme.AtividadeFinal" parent="Base.Theme.AtividadeFinal" />
+
+    <style name="Widget.App.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/spotify_green</item>
+        <item name="hintTextColor">@color/spotify_green</item>
+        <item name="android:textColorHint">@color/spotify_gray</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+    </style>
 </resources>
