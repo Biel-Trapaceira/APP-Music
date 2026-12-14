@@ -24,11 +24,19 @@ https://github.com/user-attachments/assets/0b7ebce2-204e-48f6-b726-eb6c8ce5b973
  Requisito  Implementação  Teste 
 
  RF01  `MainActivity`, `MusicaAdapter`, `MusicaDAO.listar`  Cadastrar músicas fora de ordem e conferir a lista 
+ 
  RF02  `MainActivity.recarregarLista`, `txtVazio`  Abrir o app sem músicas e ver a mensagem 
+ 
  RF03  `CadastroActivity`, `MusicaDAO.adicionar`  Preencher o formulário e salvar 
+ 
  RF04  `Validador`, `ValidacaoException`  Salvar com campos vazios e ano inválido 
+ 
  RF05  `BancoHelper`, `MusicaDAO`  Fechar o app e abrir de novo 
+ 
  RF06  `MusicaAdapter`, `CadastroActivity`, `MusicaDAO.atualizar`  Tocar em uma música, editar e salvar 
+ 
  RF07  `MusicaAdapter`, `MainActivity.confirmarExclusao`, `MusicaDAO.excluir`  Excluir confirmando e cancelando 
+ 
  RF08  `MainActivity.onResume`  Voltar do cadastro e girar a tela 
+ 
 
