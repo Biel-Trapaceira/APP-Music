@@ -11,7 +11,7 @@ https://github.com/user-attachments/assets/0b7ebce2-204e-48f6-b726-eb6c8ce5b973
 ## Requisitos funcionais
 
 - **RF01** – O app deve exibir, na tela inicial, a lista de músicas cadastradas, ordenada por artista e, em seguida, por título.
-- **RF02** – O app deve permitir abrir a tela de cadastro a partir da tela inicial.
+- **RF02** – O app deve exibir a mensagem "Nenhuma música cadastrada" na tela inicial quando não houver músicas salvas.
 - **RF03** – O app deve permitir cadastrar uma música informando título, artista, álbum e ano.
 - **RF04** – O app deve validar os dados antes de salvar (título e artista obrigatórios, ano numérico entre 1900 e o ano atual) e exibir uma mensagem clara em caso de erro, sem fechar.
 - **RF05** – O app deve gravar as músicas em um banco SQLite local e mantê-las depois que for fechado por completo e aberto novamente.
@@ -19,5 +19,16 @@ https://github.com/user-attachments/assets/0b7ebce2-204e-48f6-b726-eb6c8ce5b973
 - **RF07** – O app deve permitir excluir uma música, pedindo confirmação antes de apagar.
 - **RF08** – O app deve atualizar a lista ao voltar das outras telas e mantê-la ao girar a tela.
 
+## Matriz de rastreabilidade
 
+ Requisito  Implementação  Teste 
+
+ RF01  `MainActivity`, `MusicaAdapter`, `MusicaDAO.listar`  Cadastrar músicas fora de ordem e conferir a lista 
+ RF02  `MainActivity.recarregarLista`, `txtVazio`  Abrir o app sem músicas e ver a mensagem 
+ RF03  `CadastroActivity`, `MusicaDAO.adicionar`  Preencher o formulário e salvar 
+ RF04  `Validador`, `ValidacaoException`  Salvar com campos vazios e ano inválido 
+ RF05  `BancoHelper`, `MusicaDAO`  Fechar o app e abrir de novo 
+ RF06  `MusicaAdapter`, `CadastroActivity`, `MusicaDAO.atualizar`  Tocar em uma música, editar e salvar 
+ RF07  `MusicaAdapter`, `MainActivity.confirmarExclusao`, `MusicaDAO.excluir`  Excluir confirmando e cancelando 
+ RF08  `MainActivity.onResume`  Voltar do cadastro e girar a tela 
 
