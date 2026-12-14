@@ -1,2 +1,23 @@
-Aluno: Gabriel Souza Costa
-Turma: G101662
+# App de Música
+
+**Aluno:** Gabriel Souza Costa  
+**Turma:** G101662  
+**Tema:** App de Música
+
+## Demonstração
+
+https://github.com/user-attachments/assets/0b7ebce2-204e-48f6-b726-eb6c8ce5b973
+
+## Requisitos funcionais
+
+- **RF01** – O app deve exibir, na tela inicial, a lista de músicas cadastradas, ordenada por artista e, em seguida, por título.
+- **RF02** – O app deve permitir abrir a tela de cadastro a partir da tela inicial.
+- **RF03** – O app deve permitir cadastrar uma música informando título, artista, álbum e ano.
+- **RF04** – O app deve validar os dados antes de salvar (título e artista obrigatórios, ano numérico entre 1900 e o ano atual) e exibir uma mensagem clara em caso de erro, sem fechar.
+- **RF05** – O app deve gravar as músicas em um banco SQLite local e mantê-las depois que for fechado por completo e aberto novamente.
+- **RF06** – O app deve permitir editar uma música já cadastrada, abrindo o formulário preenchido ao tocar nela.
+- **RF07** – O app deve permitir excluir uma música, pedindo confirmação antes de apagar.
+- **RF08** – O app deve atualizar a lista ao voltar das outras telas e mantê-la ao girar a tela.
+
+
+
