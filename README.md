@@ -38,5 +38,11 @@ https://github.com/user-attachments/assets/0b7ebce2-204e-48f6-b726-eb6c8ce5b973
  RF07  `MusicaAdapter`, `MainActivity.confirmarExclusao`, `MusicaDAO.excluir`  Excluir confirmando e cancelando 
  
  RF08  `MainActivity.onResume`  Voltar do cadastro e girar a tela 
+
+ ## Defeito
+
+ Tive a proeza de ter um erro no projeto mas por estar usando a IA de apoio para fazer, sem querer corrigir sem o Debug APP, mas o erro consistia em dar erro ao salvar no banco, apresentando mensagem "Erro ao salvar no banco", e a musica não era salva e podia ate mesmo fechar o APP. 
+ 
+ 
  
 
